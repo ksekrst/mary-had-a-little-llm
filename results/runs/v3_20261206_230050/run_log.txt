@@ -1,0 +1,305 @@
+Output folder: mary_out\v3_20261206_230050
+Loading weights:   0%|          | 0/1247 [00:00<?, ?it/s]Loading weights:   2%|2         | 30/1247 [00:00<00:11, 106.40it/s]Loading weights:   3%|3         | 41/1247 [00:00<00:11, 107.29it/s]Loading weights:   4%|4         | 52/1247 [00:00<00:13, 86.81it/s] Loading weights:   5%|4         | 61/1247 [00:00<00:13, 87.17it/s]Loading weights:   6%|5         | 70/1247 [00:00<00:17, 66.41it/s]Loading weights:   7%|6         | 82/1247 [00:01<00:19, 59.84it/s]Loading weights:   8%|7         | 95/1247 [00:01<00:15, 73.78it/s]Loading weights:   8%|8         | 104/1247 [00:01<00:18, 61.76it/s]Loading weights:   9%|8         | 112/1247 [00:01<00:19, 59.38it/s]Loading weights:  10%|9         | 119/1247 [00:01<00:18, 60.71it/s]Loading weights:  10%|#         | 129/1247 [00:01<00:18, 59.61it/s]Loading weights:  11%|#         | 136/1247 [00:02<00:20, 55.04it/s]Loading weights:  12%|#1        | 145/1247 [00:02<00:22, 49.44it/s]Loading weights:  12%|#2        | 155/1247 [00:02<00:18, 59.34it/s]Loading weights:  13%|#2        | 162/1247 [00:02<00:20, 52.20it/s]Loading weights:  14%|#4        | 176/1247 [00:02<00:17, 60.90it/s]Loading weights:  15%|#4        | 183/1247 [00:02<00:17, 61.34it/s]Loading weights:  15%|#5        | 191/1247 [00:02<00:18, 56.37it/s]Loading weights:  16%|#5        | 197/1247 [00:03<00:18, 56.42it/s]Loading weights:  17%|#6        | 208/1247 [00:03<00:17, 58.35it/s]Loading weights:  17%|#7        | 214/1247 [00:03<00:18, 57.12it/s]Loading weights:  18%|#8        | 225/1247 [00:03<00:17, 59.60it/s]Loading weights:  19%|#8        | 231/1247 [00:03<00:18, 56.20it/s]Loading weights:  19%|#9        | 240/1247 [00:03<00:16, 60.58it/s]Loading weights:  20%|#9        | 247/1247 [00:03<00:17, 56.27it/s]Loading weights:  21%|##        | 257/1247 [00:04<00:19, 51.43it/s]Loading weights:  21%|##1       | 266/1247 [00:04<00:16, 58.90it/s]Loading weights:  22%|##1       | 274/1247 [00:04<00:18, 52.41it/s]Loading weights:  23%|##2       | 284/1247 [00:04<00:15, 61.64it/s]Loading weights:  23%|##3       | 291/1247 [00:04<00:17, 54.92it/s]Loading weights:  24%|##4       | 301/1247 [00:04<00:14, 63.72it/s]Loading weights:  25%|##4       | 308/1247 [00:05<00:16, 56.01it/s]Loading weights:  25%|##5       | 315/1247 [00:05<00:19, 49.05it/s]Loading weights:  26%|##6       | 325/1247 [00:05<00:16, 57.05it/s]Loading weights:  27%|##7       | 338/1247 [00:05<00:16, 54.66it/s]Loading weights:  28%|##8       | 350/1247 [00:05<00:15, 57.69it/s]Loading weights:  29%|##8       | 357/1247 [00:05<00:14, 59.60it/s]Loading weights:  29%|##9       | 366/1247 [00:06<00:15, 56.41it/s]Loading weights:  30%|##9       | 372/1247 [00:06<00:15, 56.11it/s]Loading weights:  31%|###       | 385/1247 [00:06<00:16, 52.09it/s]Loading weights:  32%|###1      | 398/1247 [00:06<00:17, 49.69it/s]Loading weights:  34%|###3      | 418/1247 [00:07<00:14, 57.91it/s]Loading weights:  35%|###4      | 432/1247 [00:07<00:12, 62.71it/s]Loading weights:  35%|###5      | 439/1247 [00:07<00:13, 58.76it/s]Loading weights:  36%|###6      | 449/1247 [00:07<00:12, 62.26it/s]Loading weights:  37%|###6      | 456/1247 [00:07<00:13, 57.95it/s]Loading weights:  37%|###7      | 465/1247 [00:07<00:12, 60.22it/s]Loading weights:  38%|###7      | 472/1247 [00:07<00:13, 56.48it/s]Loading weights:  39%|###8      | 481/1247 [00:08<00:14, 51.54it/s]Loading weights:  39%|###9      | 492/1247 [00:08<00:12, 62.32it/s]Loading weights:  40%|####      | 499/1247 [00:08<00:13, 54.48it/s]Loading weights:  41%|####1     | 513/1247 [00:08<00:10, 71.94it/s]Loading weights:  45%|####4     | 556/1247 [00:08<00:04, 152.52it/s]Loading weights:  48%|####8     | 604/1247 [00:08<00:02, 229.00it/s]Loading weights:  51%|#####     | 634/1247 [00:08<00:02, 240.63it/s]Loading weights:  53%|#####3    | 661/1247 [00:09<00:03, 179.72it/s]Loading weights:  55%|#####4    | 683/1247 [00:09<00:03, 165.39it/s]Loading weights:  56%|#####6    | 703/1247 [00:09<00:03, 146.36it/s]Loading weights:  58%|#####7    | 720/1247 [00:09<00:03, 134.66it/s]Loading weights:  59%|#####8    | 735/1247 [00:09<00:03, 129.30it/s]Loading weights:  60%|######    | 751/1247 [00:09<00:03, 134.71it/s]Loading weights:  61%|######1   | 766/1247 [00:09<00:03, 123.46it/s]Loading weights:  70%|######9   | 869/1247 [00:10<00:01, 328.27it/s]Loading weights:  78%|#######8  | 978/1247 [00:10<00:00, 493.73it/s]Loading weights:  83%|########2 | 1033/1247 [00:10<00:00, 323.53it/s]Loading weights:  86%|########6 | 1077/1247 [00:10<00:00, 268.56it/s]Loading weights:  89%|########9 | 1113/1247 [00:11<00:00, 225.52it/s]Loading weights:  92%|#########1| 1143/1247 [00:11<00:00, 199.72it/s]Loading weights:  94%|#########3| 1168/1247 [00:11<00:00, 191.05it/s]Loading weights:  96%|#########5| 1191/1247 [00:11<00:00, 185.24it/s]Loading weights:  97%|#########7| 1212/1247 [00:11<00:00, 172.25it/s]Loading weights:  99%|#########8| 1233/1247 [00:11<00:00, 174.12it/s]Loading weights: 100%|##########| 1247/1247 [00:11<00:00, 105.08it/s]
+image tokens at positions 0..31; 32 layers; hidden size 2560
+recorded 150 colours and saved the raw states  41s
+gray patch untouched: model says 'Grey'
+  layer 0: maps fitted and scored  45s
+  layer 0: transplants done and saved  244s   (ceiling check: real_full same_word = 1.000)
+  layer 4: maps fitted and scored  248s
+  layer 4: transplants done and saved  430s   (ceiling check: real_full same_word = 1.000)
+  layer 12: maps fitted and scored  434s
+  layer 12: transplants done and saved  623s   (ceiling check: real_full same_word = 0.986)
+
+== TRANSPLANT, all colours  [scheme=bw (black-and-white room), layer=0]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full       140        1.000        0.936        0.000        0.993        1.000        0.004
+real_half       140        0.986        0.721        0.018        0.829        1.000        1.292
+text_map        140        0.243        0.157        0.313        0.000        0.036       70.415
+phys_lin        140        0.193        0.021        0.356        0.000        0.014       67.549
+phys_rbf        140        0.321        0.014        0.355        0.000        0.029       75.973
+nn_tokens       140        0.193        0.179        0.381        0.000        0.086       52.481
+mean_tokens     140        0.307        0.021        0.359        0.000        0.007       76.742
+raw_text        140        0.557        0.021        0.318        0.000        0.029       76.742
+shuffled_text   140        0.064        0.029        0.403        0.000        0.000       71.191
+shuffled_phys   140        0.171        0.021        0.359        0.000        0.014       68.268
+random          140        0.200        0.021        0.358        0.000        0.007       76.755
+none            140        0.000        0.000        0.485        0.000        0.007       72.371
+
+== TRANSPLANT, all colours  [scheme=bw (black-and-white room), layer=4]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full       140        1.000        0.871        0.000        0.993        1.000        0.004
+real_half       140        0.986        0.779        0.018        0.836        1.000        1.113
+text_map        140        0.236        0.164        0.316        0.000        0.050       69.871
+phys_lin        140        0.093        0.021        0.368        0.000        0.014       67.549
+phys_rbf        140        0.164        0.021        0.361        0.000        0.029       75.973
+nn_tokens       140        0.193        0.171        0.380        0.000        0.079       52.481
+mean_tokens     140        0.193        0.021        0.365        0.000        0.007       76.742
+raw_text        140        0.750        0.200        0.210        0.000        0.043       76.518
+shuffled_text   140        0.043        0.029        0.391        0.000        0.014       74.198
+shuffled_phys   140        0.093        0.021        0.374        0.000        0.007       76.742
+random          140        0.150        0.029        0.365        0.000        0.000       76.317
+none            140        0.000        0.000        0.485        0.000        0.007       72.371
+
+== TRANSPLANT, all colours  [scheme=bw (black-and-white room), layer=12]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full       140        0.986        0.529        0.000        0.921        1.000        0.302
+real_half       140        0.971        0.450        0.022        0.771        1.000        2.267
+text_map        140        0.236        0.150        0.318        0.000        0.036       71.058
+phys_lin        140        0.071        0.021        0.365        0.000        0.021       67.356
+phys_rbf        140        0.164        0.021        0.362        0.000        0.029       76.013
+nn_tokens       140        0.193        0.150        0.379        0.000        0.079       52.481
+mean_tokens     140        0.193        0.021        0.365        0.000        0.007       76.742
+raw_text        140        0.771        0.300        0.107        0.014        0.179       67.681
+shuffled_text   140        0.186        0.071        0.350        0.000        0.021       73.958
+shuffled_phys   140        0.064        0.021        0.365        0.000        0.014       71.204
+random          140        0.207        0.036        0.361        0.000        0.029       75.815
+none            140        0.000        0.000        0.485        0.000        0.007       72.371
+
+== TRANSPLANT, red sector only  [scheme=bw (black-and-white room), layer=0]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full        13        1.000        0.923        0.000        1.000        1.000        0.000
+real_half        13        1.000        0.923        0.019        1.000        1.000        0.000
+text_map         13        0.000        0.154        0.389        0.000        0.000       82.016
+phys_lin         13        0.000        0.000        0.432        0.000        0.000       80.476
+phys_rbf         13        0.000        0.000        0.430        0.000        0.000       86.942
+nn_tokens        13        0.077        0.231        0.403        0.000        0.077       66.364
+mean_tokens      13        0.000        0.000        0.430        0.000        0.000       86.942
+raw_text         13        0.000        0.000        0.394        0.000        0.000       86.942
+shuffled_text    13        0.000        0.000        0.503        0.000        0.000       81.484
+shuffled_phys    13        0.000        0.000        0.452        0.000        0.000       80.373
+random           13        0.077        0.000        0.423        0.000        0.000       86.942
+none             13        0.000        0.000        0.530        0.000        0.000       76.647
+
+== PREDICTION of the 32 tokens  [scheme=bw (black-and-white room), layer=0]
+cond              n          cos         top1         top5   nearest_dE
+text_map        140        0.282        0.000        0.050       71.871
+phys_lin        140       -0.030        0.000        0.036       71.960
+phys_rbf        140        0.157        0.000        0.107       55.417
+nn_tokens       140        0.171        0.000        0.071       52.481
+raw_text        140        0.017        0.086        0.293       49.058
+shuffled_text   140       -0.087        0.000        0.007       73.885
+shuffled_phys   140        0.064        0.000        0.021       69.102
+random          140       -0.000        0.007        0.021       77.432
+
+== TRANSPLANT, all colours  [scheme=sector (one hue sector withheld), layer=0]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full       150        1.000        0.933        0.000        0.993        1.000        0.003
+real_half       150        0.967        0.713        0.019        0.833        1.000        1.213
+text_map        150        0.680        0.367        0.126        0.060        0.300       45.257
+phys_lin        150        0.513        0.260        0.156        0.053        0.327       30.439
+phys_rbf        150        0.807        0.540        0.071        0.307        0.700       13.789
+nn_tokens       150        0.620        0.433        0.150        0.000        0.473       19.068
+mean_tokens     150        0.093        0.113        0.363        0.000        0.000       89.294
+raw_text        150        0.267        0.080        0.328        0.000        0.007       85.984
+shuffled_text   150        0.140        0.093        0.425        0.007        0.027       85.437
+shuffled_phys   150        0.093        0.107        0.365        0.000        0.000       86.092
+random          150        0.093        0.087        0.357        0.000        0.000       95.373
+none            150        0.013        0.000        0.473        0.007        0.033       71.362
+
+== TRANSPLANT, all colours  [scheme=sector (one hue sector withheld), layer=4]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full       150        1.000        0.880        0.000        0.993        1.000        0.003
+real_half       150        0.967        0.767        0.019        0.840        1.000        1.046
+text_map        150        0.687        0.360        0.126        0.067        0.300       45.037
+phys_lin        150        0.520        0.253        0.158        0.073        0.320       30.261
+phys_rbf        150        0.787        0.540        0.073        0.307        0.720       13.549
+nn_tokens       150        0.620        0.420        0.150        0.000        0.447       19.068
+mean_tokens     150        0.093        0.140        0.362        0.000        0.000       97.988
+raw_text        150        0.607        0.087        0.219        0.047        0.187       54.416
+shuffled_text   150        0.100        0.047        0.423        0.000        0.027       91.594
+shuffled_phys   150        0.100        0.127        0.368        0.007        0.027       84.789
+random          150        0.073        0.093        0.358        0.000        0.000       92.637
+none            150        0.013        0.000        0.473        0.007        0.033       71.362
+
+== TRANSPLANT, all colours  [scheme=sector (one hue sector withheld), layer=12]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full       150        0.987        0.547        0.000        0.927        1.000        0.282
+real_half       150        0.960        0.453        0.023        0.780        1.000        2.124
+text_map        150        0.673        0.327        0.126        0.067        0.320       45.272
+phys_lin        150        0.540        0.213        0.157        0.073        0.327       29.278
+phys_rbf        150        0.767        0.360        0.073        0.307        0.687       14.036
+nn_tokens       150        0.620        0.353        0.150        0.013        0.447       19.025
+mean_tokens     150        0.047        0.040        0.362        0.000        0.000      101.344
+raw_text        150        0.733        0.340        0.112        0.113        0.380       38.809
+shuffled_text   150        0.133        0.060        0.429        0.000        0.013       88.637
+shuffled_phys   150        0.040        0.040        0.384        0.000        0.013       94.859
+random          150        0.067        0.093        0.357        0.000        0.007       93.967
+none            150        0.013        0.000        0.473        0.007        0.033       71.362
+
+== TRANSPLANT, red sector only  [scheme=sector (one hue sector withheld), layer=0]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full        13        1.000        0.923        0.000        1.000        1.000        0.000
+real_half        13        1.000        0.923        0.019        1.000        1.000        0.000
+text_map         13        0.615        0.308        0.159        0.000        0.231       57.220
+phys_lin         13        0.308        0.308        0.200        0.000        0.154       34.437
+phys_rbf         13        0.692        0.615        0.117        0.000        0.462       22.754
+nn_tokens        13        0.308        0.308        0.237        0.000        0.385       22.781
+mean_tokens      13        0.000        0.000        0.418        0.000        0.000       87.536
+raw_text         13        0.000        0.231        0.370        0.000        0.000       99.551
+shuffled_text    13        0.385        0.154        0.318        0.000        0.154       78.505
+shuffled_phys    13        0.000        0.000        0.403        0.000        0.000       80.013
+random           13        0.077        0.077        0.381        0.000        0.000       99.200
+none             13        0.000        0.000        0.530        0.000        0.000       76.647
+
+== PREDICTION of the 32 tokens  [scheme=sector (one hue sector withheld), layer=0]
+cond              n          cos         top1         top5   nearest_dE
+text_map        150        0.352        0.047        0.213       55.003
+phys_lin        150        0.450        0.060        0.213       34.610
+phys_rbf        150        0.734        0.233        0.687       15.269
+nn_tokens       150        0.645        0.000        0.480       19.068
+raw_text        150        0.028        0.093        0.347       45.988
+shuffled_text   150        0.017        0.000        0.020       89.853
+shuffled_phys   150       -0.007        0.000        0.007       84.132
+random          150       -0.000        0.007        0.027       85.854
+
+== TRANSPLANT, all colours  [scheme=random (single shades withheld), layer=0]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full       150        1.000        0.933        0.000        0.993        1.000        0.003
+real_half       150        0.967        0.713        0.019        0.833        1.000        1.213
+text_map        150        0.793        0.527        0.074        0.173        0.507       33.436
+phys_lin        150        0.740        0.367        0.087        0.220        0.687       18.639
+phys_rbf        150        0.927        0.787        0.018        0.693        0.960        3.749
+nn_tokens       150        0.813        0.693        0.054        0.000        0.853       10.780
+mean_tokens     150        0.287        0.140        0.311        0.000        0.033       81.416
+raw_text        150        0.447        0.087        0.272        0.020        0.080       61.990
+shuffled_text   150        0.180        0.060        0.396        0.000        0.020       81.532
+shuffled_phys   150        0.220        0.133        0.308        0.000        0.027       73.604
+random          150        0.253        0.087        0.312        0.000        0.027       82.829
+none            150        0.013        0.000        0.473        0.007        0.033       71.362
+
+== TRANSPLANT, all colours  [scheme=random (single shades withheld), layer=4]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full       150        1.000        0.880        0.000        0.993        1.000        0.003
+real_half       150        0.967        0.767        0.019        0.840        1.000        1.046
+text_map        150        0.793        0.507        0.074        0.167        0.520       33.017
+phys_lin        150        0.727        0.373        0.088        0.207        0.687       18.560
+phys_rbf        150        0.920        0.773        0.018        0.673        0.960        3.911
+nn_tokens       150        0.813        0.667        0.054        0.000        0.833       10.780
+mean_tokens     150        0.287        0.127        0.309        0.007        0.013       81.672
+raw_text        150        0.707        0.107        0.174        0.087        0.273       42.819
+shuffled_text   150        0.200        0.147        0.388        0.000        0.033       86.063
+shuffled_phys   150        0.287        0.113        0.313        0.007        0.047       77.813
+random          150        0.213        0.133        0.312        0.000        0.020       80.788
+none            150        0.013        0.000        0.473        0.007        0.033       71.362
+
+== TRANSPLANT, all colours  [scheme=random (single shades withheld), layer=12]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full       150        0.987        0.547        0.000        0.927        1.000        0.282
+real_half       150        0.960        0.453        0.023        0.780        1.000        2.124
+text_map        150        0.793        0.427        0.074        0.173        0.513       32.083
+phys_lin        150        0.727        0.307        0.089        0.200        0.687       17.807
+phys_rbf        150        0.920        0.493        0.018        0.613        0.967        4.216
+nn_tokens       150        0.813        0.480        0.054        0.060        0.820       10.588
+mean_tokens     150        0.287        0.040        0.311        0.007        0.027       79.367
+raw_text        150        0.767        0.333        0.104        0.127        0.407       36.588
+shuffled_text   150        0.147        0.087        0.387        0.007        0.040       83.580
+shuffled_phys   150        0.240        0.053        0.315        0.007        0.027       78.909
+random          150        0.220        0.067        0.316        0.013        0.013       80.458
+none            150        0.013        0.000        0.473        0.007        0.033       71.362
+
+== TRANSPLANT, red sector only  [scheme=random (single shades withheld), layer=0]
+cond              n    same_word   same_token           js   shade_top1   shade_top5     shade_dE
+real_full        13        1.000        0.923        0.000        1.000        1.000        0.000
+real_half        13        1.000        0.923        0.019        1.000        1.000        0.000
+text_map         13        0.846        0.692        0.065        0.385        0.769       13.046
+phys_lin         13        0.769        0.538        0.068        0.231        0.538       18.212
+phys_rbf         13        0.923        0.846        0.028        0.538        1.000        4.389
+nn_tokens        13        0.846        0.769        0.058        0.000        1.000       10.169
+mean_tokens      13        0.000        0.308        0.352        0.000        0.000      104.566
+raw_text         13        0.385        0.231        0.303        0.000        0.000       77.992
+shuffled_text    13        0.000        0.077        0.535        0.000        0.000       98.874
+shuffled_phys    13        0.154        0.154        0.348        0.000        0.000       82.629
+random           13        0.308        0.231        0.323        0.000        0.000       80.706
+none             13        0.000        0.000        0.530        0.000        0.000       76.647
+
+== PREDICTION of the 32 tokens  [scheme=random (single shades withheld), layer=0]
+cond              n          cos         top1         top5   nearest_dE
+text_map        150        0.473        0.127        0.500       42.418
+phys_lin        150        0.568        0.127        0.540       25.549
+phys_rbf        150        0.904        0.573        0.980        4.747
+nn_tokens       150        0.834        0.000        0.833       10.780
+raw_text        150        0.027        0.093        0.347       46.477
+shuffled_text   150        0.022        0.013        0.020       80.953
+shuffled_phys   150        0.003        0.000        0.020       85.196
+random          150        0.000        0.007        0.047       86.953
+
+== VERDICTS (decision rule; primary is scheme=sector, layer=0; bw = black-and-white room, random = single shades)
+   scheme=bw     layer= 0 text_map : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_text on word and shade)
+   scheme=bw     layer= 0 phys_lin : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=bw     layer= 0 phys_rbf : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=sector layer= 0 text_map : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_text on word and shade)
+   scheme=sector layer= 0 phys_lin : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=sector layer= 0 phys_rbf : PASS (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=random layer= 0 text_map : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_text on word and shade)
+   scheme=random layer= 0 phys_lin : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=random layer= 0 phys_rbf : PASS (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=bw     layer= 4 text_map : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_text on word and shade)
+   scheme=bw     layer= 4 phys_lin : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=bw     layer= 4 phys_rbf : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=sector layer= 4 text_map : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_text on word and shade)
+   scheme=sector layer= 4 phys_lin : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=sector layer= 4 phys_rbf : PASS (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=random layer= 4 text_map : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_text on word and shade)
+   scheme=random layer= 4 phys_lin : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=random layer= 4 phys_rbf : PASS (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=bw     layer=12 text_map : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_text on word and shade)
+   scheme=bw     layer=12 phys_lin : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=bw     layer=12 phys_rbf : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=sector layer=12 text_map : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_text on word and shade)
+   scheme=sector layer=12 phys_lin : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=sector layer=12 phys_rbf : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=random layer=12 text_map : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_text on word and shade)
+   scheme=random layer=12 phys_lin : FAIL (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+   scheme=random layer=12 phys_rbf : PASS (must beat mean_tokens, nn_tokens, raw_text, shuffled_phys on word and shade)
+
+== Map settings chosen on training colours (count of folds)
+   layer 0 bw     phys_lin  lab+rgb        lambda=10  x1
+   layer 0 bw     phys_rbf  sigma_10       lambda=0.1  x1
+   layer 0 bw     text_map  text_layer_16  lambda=0.0001  x1
+   layer 0 random phys_lin  lab+rgb        lambda=0.01  x10
+   layer 0 random phys_rbf  sigma_20       lambda=0.1  x10
+   layer 0 random text_map  text_layer_16  lambda=0.0001  x10
+   layer 0 sector phys_lin  lab+rgb        lambda=0.01  x13
+   layer 0 sector phys_rbf  sigma_20       lambda=0.01  x2
+   layer 0 sector phys_rbf  sigma_20       lambda=0.1  x11
+   layer 0 sector text_map  text_layer_16  lambda=0.0001  x13
+
+== What the model says for the red sector, scheme=sector, layer 0 (first answer token)
+   red              really: red      | text_map: It  phys_lin: It  phys_rbf: This  nn_tokens: Orange  mean_tokens: This  raw_text: It
+   salmon           really: It       | text_map: This  phys_lin: It  phys_rbf: It  nn_tokens: Orange  mean_tokens: This  raw_text: It
+   rose             really: It       | text_map: It  phys_lin: It  phys_rbf: It  nn_tokens: It  mean_tokens: This  raw_text: It
+   dark red         really: red      | text_map: This  phys_lin: It  phys_rbf: red  nn_tokens: brown  mean_tokens: This  raw_text: It
+   brick red        really: red      | text_map: This  phys_lin: It  phys_rbf: red  nn_tokens: red  mean_tokens: This  raw_text: It
+   light red        really: red      | text_map: It  phys_lin: It  phys_rbf: It  nn_tokens: Orange  mean_tokens: This  raw_text: It
+   crimson          really: red      | text_map: This  phys_lin: It  phys_rbf: red  nn_tokens: brown  mean_tokens: This  raw_text: It
+   brick            really: red      | text_map: Dark  phys_lin: It  phys_rbf: red  nn_tokens: brown  mean_tokens: This  raw_text: It
+   coral            really: It       | text_map: This  phys_lin: It  phys_rbf: This  nn_tokens: Orange  mean_tokens: This  raw_text: This
+   red orange       really: Orange   | text_map: Orange  phys_lin: It  phys_rbf: Orange  nn_tokens: Orange  mean_tokens: This  raw_text: This
+   dusty rose       really: It       | text_map: It  phys_lin: It  phys_rbf: It  nn_tokens: It  mean_tokens: This  raw_text: It
+   pinkish red      really: red      | text_map: It  phys_lin: It  phys_rbf: It  nn_tokens: It  mean_tokens: This  raw_text: It
+   bright red       really: red      | text_map: red  phys_lin: It  phys_rbf: This  nn_tokens: Orange  mean_tokens: This  raw_text: It
+
+== Embedding rows against the text-only parent (the open point from the pilot)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s]Loading weights: 100%|##########| 517/517 [00:00<00:00, 32370.80it/s]
+mary_v3.py:457: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  diff = float((a[:rows] - b[:rows]).abs().max())
+   parent (50272, 2560)  BLIP-2 (50304, 2560)  max |difference| on the 50272 shared rows: 0.000e+00
+   -> shared rows identical
+
+Total time 625s. Everything is in: mary_out\v3_20261206_230050
+   mary_v3_colors.csv
+   mary_v3_map_settings.csv
+   mary_v3_prediction_rows.csv
+   mary_v3_prediction_summary.csv
+   mary_v3_results.pdf
+   mary_v3_results.png
+   mary_v3_states.npz
+   mary_v3_summary.json
+   mary_v3_transplant_by_sector.csv
+   mary_v3_transplant_rows.csv
+   mary_v3_transplant_summary.csv
+   mary_v3_transplant_summary_red.csv
+   mary_v3_verdicts.csv
+   run_log.txt

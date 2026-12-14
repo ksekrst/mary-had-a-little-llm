@@ -1,0 +1,14 @@
+color,real_image,real_full,phys_rbf,two_name,txt_name,two_rgb,txt_rgb,nn_tokens,raw_text,none
+red,Red,Red,Orange,Red,Red,Purple,Red,Orange,Red,Gray
+salmon,Red,Red,Red,Red,Yellow,Orange,Red,Orange,Purple,Gray
+rose,Red,Red,Pink,Pink,Pink,Red,Red,Pink,Purple,Gray
+dark red,Red,Red,Red,Red,Red,Purple,Red,Red,Red,Gray
+brick red,Red,Red,Orange,Red,Red,Orange,Red,Orange,Red,Gray
+light red,Red,Red,Red,Red,Red,Red,Pink,Orange,Red,Gray
+crimson,Red,Red,Red,Purple,Red,Orange,Red,Red,Red,Gray
+brick,Red,Red,Red,Brown,Blue,Red,Red,Red,Red,Gray
+coral,Red,Red,Red,Yellow,Yellow,Red,Orange,Orange,Purple,Gray
+red orange,Orange,Orange,Orange,Purple,Orange,Orange,Orange,Orange,Orange,Gray
+dusty rose,Red,Red,Red,Pink,Purple,Brown,Purple,Pink,Purple,Gray
+pinkish red,Red,Red,Purple,Red,Red,Purple,Purple,Pink,Red,Gray
+bright red,Red,Red,Purple,Purple,Red,Orange,Red,Orange,Red,Gray

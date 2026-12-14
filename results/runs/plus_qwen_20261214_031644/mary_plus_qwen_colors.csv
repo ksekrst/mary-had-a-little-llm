@@ -1,0 +1,151 @@
+name,r,g,b,hex,h,s,l,L,a,b_lab,sector,really_sees,really_says_token
+purple,126,30,156,#7e1e9c,286,68,36,33.49,57.3,-47.86,hue300,purple,Purple
+green,21,176,26,#15b01a,122,79,39,62.75,-63.23,58.94,hue120,green,Green
+blue,3,67,223,#0343df,223,97,44,36.67,45.33,-82.46,hue210,blue,Blue
+pink,255,129,192,#ff81c0,330,100,75,70.02,54.82,-10.63,hue330,pink,Pink
+brown,101,55,0,#653700,33,100,20,28.11,16.74,38.36,hue030,brown,Brown
+red,229,0,0,#e50000,0,100,45,47.83,73.84,61.96,hue000,red,Red
+light blue,149,208,252,#95d0fc,206,94,79,81.03,-7.95,-27.5,hue210,blue,Blue
+teal,2,147,134,#029386,175,97,29,54.66,-35.81,-2.47,hue180,green,Green
+orange,249,115,6,#f97306,27,95,50,63.69,46.89,70.64,hue030,orange,Orange
+light green,150,249,123,#96f97b,107,91,73,89.7,-51.91,51.09,hue120,green,Green
+magenta,194,0,120,#c20078,323,100,38,42.5,70.9,-10.68,hue330,purple,Purple
+yellow,255,255,20,#ffff14,60,100,54,97.16,-21.39,92.93,hue060,yellow,Yellow
+sky blue,117,187,253,#75bbfd,209,97,73,73.81,-3.79,-39.31,hue210,blue,Blue
+grey,146,149,145,#929591,105,2,58,61.35,-1.86,1.73,achromatic,gray,Gray
+lime green,137,254,5,#89fe05,88,99,51,89.96,-64.76,85.63,hue090,green,Green
+light purple,191,119,246,#bf77f6,274,88,72,62.44,50.75,-52.99,hue270,purple,Purple
+violet,154,14,234,#9a0eea,278,89,49,42.95,79.9,-77.98,hue270,purple,Purple
+dark green,3,53,0,#033500,117,100,10,18.21,-27.57,25.31,hue120,green,Green
+turquoise,6,194,172,#06c2ac,173,94,39,70.59,-45.33,-0.38,hue180,green,Green
+lavender,199,159,239,#c79fef,270,71,78,71.67,29.81,-34.62,hue270,purple,Purple
+dark blue,0,3,91,#00035b,238,100,18,7.41,35.28,-49.73,hue240,blue,Blue
+tan,209,178,111,#d1b26f,41,52,63,73.9,2.45,38.27,hue030,yellow,Yellow
+cyan,0,255,255,#00ffff,180,100,50,91.11,-48.09,-14.13,hue180,blue,Blue
+aqua,19,234,201,#13eac9,171,85,50,83.55,-53.67,2.95,hue180,blue,Blue
+forest green,6,71,12,#06470c,126,84,15,25.48,-32.2,28.23,hue120,green,Green
+mauve,174,113,129,#ae7181,344,27,56,54.44,26.35,1.24,hue330,pink,Pink
+dark purple,53,6,62,#35063e,290,82,13,10.81,31.17,-23.77,hue300,purple,Purple
+bright green,1,255,7,#01ff07,121,100,50,87.75,-86.06,82.66,hue120,green,Green
+maroon,101,0,33,#650021,340,100,20,19.55,41.83,11.33,hue330,red,Red
+olive,110,117,14,#6e750e,64,79,26,47.07,-15.07,49.43,hue060,yellow,Yellow
+salmon,255,121,108,#ff796c,5,100,71,66.54,49.97,31.61,hue000,red,Red
+beige,230,218,166,#e6daa6,49,56,78,86.86,-3.78,27.14,hue060,yellow,Yellow
+royal blue,5,4,170,#0504aa,240,95,34,20.13,57.4,-78.79,hue240,blue,Blue
+navy blue,0,17,70,#001146,225,100,14,7.61,17.96,-34.91,hue240,blue,Blue
+lilac,206,162,253,#cea2fd,269,96,81,73.58,33.29,-39.2,hue270,purple,Purple
+black,0,0,0,#000000,0,0,0,0.0,0.0,0.0,achromatic,black,Black
+hot pink,255,2,141,#ff028d,327,100,50,55.31,85.39,-3.09,hue330,pink,Pink
+light brown,173,129,80,#ad8150,32,37,50,57.24,11.1,32.99,hue030,yellow,Yellow
+pale green,199,253,181,#c7fdb5,105,95,85,94.2,-29.95,29.06,hue120,green,Green
+peach,255,176,124,#ffb07c,24,100,74,78.33,23.3,38.14,hue030,orange,Orange
+olive green,103,122,4,#677a04,70,94,25,48.02,-21.18,52.08,hue060,green,Green
+dark pink,203,65,107,#cb416b,342,57,53,48.94,57.39,6.96,hue330,pink,Red
+periwinkle,142,130,254,#8e82fe,246,98,75,60.67,34.69,-60.5,hue240,purple,Purple
+sea green,83,252,161,#53fca1,148,97,66,88.94,-63.17,31.25,hue150,green,Green
+lime,170,255,50,#aaff32,85,100,60,91.82,-53.41,80.95,hue090,green,Green
+indigo,56,2,130,#380282,265,97,26,17.9,49.37,-57.65,hue270,purple,Purple
+mustard,206,179,1,#ceb301,52,99,41,73.13,-4.62,75.13,hue060,yellow,Yellow
+light pink,255,209,223,#ffd1df,342,100,91,88.06,18.3,-0.8,achromatic,pink,Pink
+rose,207,98,117,#cf6275,350,53,60,55.37,44.91,10.19,hue000,red,Red
+bright blue,1,101,252,#0165fc,216,99,50,47.42,34.72,-81.14,hue210,blue,Blue
+neon green,12,255,12,#0cff0c,120,100,52,87.79,-85.67,82.32,hue120,green,Green
+burnt orange,192,78,1,#c04e01,24,99,38,47.83,42.95,57.67,hue030,orange,Orange
+aquamarine,4,216,178,#04d8b2,169,96,43,77.49,-52.84,6.38,hue180,green,Green
+navy,1,21,62,#01153e,220,97,12,8.04,11.15,-28.54,hue210,blue,Blue
+grass green,63,155,11,#3f9b0b,98,87,33,56.61,-49.97,56.97,hue090,green,Green
+pale blue,208,254,254,#d0fefe,180,96,91,96.59,-14.54,-4.85,achromatic,white,White
+dark red,132,0,0,#840000,0,100,26,26.47,49.12,39.25,hue000,red,Red
+bright purple,190,3,253,#be03fd,285,98,50,49.62,88.67,-77.53,hue270,purple,Purple
+yellow green,192,251,45,#c0fb2d,77,96,58,91.86,-43.98,82.65,hue090,yellow,Yellow
+gold,219,180,12,#dbb40c,49,90,45,74.66,0.68,75.58,hue060,yellow,Yellow
+mint green,143,255,159,#8fff9f,129,100,78,91.62,-51.46,36.14,hue120,green,Green
+plum,88,15,65,#580f41,319,71,20,19.22,37.39,-12.16,hue330,purple,Purple
+royal purple,75,0,110,#4b006e,281,100,22,18.46,47.35,-43.77,hue270,purple,Purple
+brick red,143,20,2,#8f1402,8,97,28,30.27,48.51,42.58,hue000,red,Red
+dark teal,1,77,78,#014d4e,181,97,15,29.07,-19.74,-6.5,hue180,blue,Blue
+burgundy,97,0,35,#610023,338,100,19,18.64,40.9,8.51,hue330,red,Red
+khaki,170,166,98,#aaa662,57,30,53,67.05,-8.64,35.65,hue060,yellow,Yellow
+blue green,19,126,109,#137e6d,170,74,28,47.19,-32.54,1.18,hue180,green,Green
+seafoam green,122,249,171,#7af9ab,143,91,73,89.31,-52.33,26.89,hue150,green,Green
+kelly green,2,171,46,#02ab2e,136,98,34,61.08,-61.54,51.08,hue150,green,Green
+pea green,142,171,18,#8eab12,71,81,37,65.69,-28.24,64.94,hue060,yellow,Yellow
+taupe,185,162,129,#b9a281,35,29,62,67.83,3.39,20.29,hue030,gray,Gray
+dark brown,52,28,2,#341c02,31,93,11,13.02,9.25,18.69,hue030,black,Black
+deep purple,54,1,63,#36013f,291,97,13,10.3,33.93,-25.31,hue300,purple,Purple
+chartreuse,193,248,10,#c1f80a,74,94,51,91.0,-43.02,87.27,hue060,yellow,Yellow
+bright pink,254,1,177,#fe01b1,318,99,50,56.36,88.54,-22.77,hue330,pink,Pink
+light orange,253,170,72,#fdaa48,32,98,64,76.13,22.18,60.75,hue030,orange,Orange
+mint,159,254,176,#9ffeb0,131,98,81,92.3,-43.77,28.67,hue120,green,Green
+pastel green,176,255,157,#b0ff9d,108,100,81,93.09,-41.92,39.34,hue120,green,Green
+sand,226,202,118,#e2ca76,47,65,67,81.69,-2.5,44.78,hue060,yellow,Yellow
+dark orange,198,81,2,#c65102,24,98,39,49.37,43.81,58.82,hue030,orange,Orange
+spring green,169,249,113,#a9f971,95,92,71,90.49,-46.92,56.81,hue090,green,Green
+puce,165,126,82,#a57e52,32,34,48,55.62,9.53,29.68,hue030,brown,Brown
+seafoam,128,249,173,#80f9ad,142,91,74,89.56,-50.51,26.25,hue150,green,Green
+grey blue,107,139,164,#6b8ba4,206,24,53,56.36,-4.91,-16.84,hue210,blue,Blue
+army green,75,93,22,#4b5d16,75,62,23,36.71,-18.01,36.38,hue090,green,Green
+dark grey,54,55,55,#363737,180,1,21,22.97,-0.43,-0.15,achromatic,black,Black
+dark yellow,213,182,10,#d5b60a,51,91,44,74.59,-3.02,75.5,hue060,yellow,Yellow
+goldenrod,250,194,5,#fac205,46,96,50,81.25,6.74,82.45,hue060,yellow,Yellow
+slate,81,101,114,#516572,204,17,38,41.64,-4.19,-9.77,hue210,blue,Blue
+light teal,144,228,193,#90e4c1,155,61,73,84.62,-33.15,9.09,hue150,green,Green
+rust,168,60,9,#a83c09,19,90,35,40.54,42.45,48.95,hue030,orange,Orange
+deep blue,4,2,115,#040273,241,97,23,11.32,43.1,-59.09,hue240,blue,Blue
+pale pink,255,207,220,#ffcfdc,344,100,91,87.51,18.87,-0.01,achromatic,pink,Pink
+cerulean,4,133,209,#0485d1,202,96,42,53.39,-1.97,-47.37,hue210,blue,Blue
+light red,255,71,76,#ff474c,358,100,64,58.32,68.8,39.26,hue000,red,Red
+mustard yellow,210,189,10,#d2bd0a,54,91,43,76.14,-7.95,76.52,hue060,yellow,Yellow
+ochre,191,144,5,#bf9005,45,95,38,62.54,7.45,66.39,hue030,yellow,Yellow
+pale yellow,255,255,132,#ffff84,60,100,76,97.81,-16.2,58.21,hue060,yellow,Yellow
+crimson,140,0,15,#8c000f,354,100,27,28.41,51.52,35.24,hue000,red,Red
+fuchsia,237,13,217,#ed0dd9,305,90,49,55.39,89.34,-47.56,hue300,purple,Purple
+hunter green,11,64,8,#0b4008,117,78,14,22.85,-29.05,27.25,hue120,green,Green
+blue grey,96,124,142,#607c8e,203,19,47,50.52,-5.48,-13.0,hue210,blue,Blue
+slate blue,91,124,153,#5b7c99,208,25,48,50.62,-3.94,-19.32,hue210,blue,Blue
+pale purple,183,144,212,#b790d4,274,44,70,65.57,27.38,-29.31,hue270,purple,Purple
+sea blue,4,116,149,#047495,194,95,30,45.2,-14.94,-25.55,hue180,blue,Blue
+pinkish purple,214,72,215,#d648d7,300,64,56,55.93,71.75,-45.8,hue300,purple,Purple
+light grey,216,220,214,#d8dcd6,100,8,85,87.31,-2.43,2.47,achromatic,white,White
+leaf green,92,169,4,#5ca904,88,95,34,62.22,-46.74,63.0,hue090,green,Green
+light yellow,255,254,122,#fffe7a,60,100,74,97.45,-16.54,62.3,hue060,yellow,Yellow
+eggplant,56,8,53,#380835,304,75,13,11.08,29.17,-16.84,hue300,purple,Purple
+steel blue,90,125,154,#5a7d9a,207,26,48,50.89,-4.51,-19.49,hue210,blue,Blue
+moss green,101,139,56,#658b38,87,43,38,53.51,-27.55,39.4,hue090,green,Green
+robin's egg blue,152,239,249,#98eff9,186,89,79,89.51,-23.7,-13.09,hue180,blue,Blue
+white,255,255,255,#ffffff,0,0,100,100.0,-0.0,0.0,achromatic,white,White
+grey green,120,155,115,#789b73,112,17,53,60.49,-20.12,17.14,hue120,green,Green
+sage,135,174,115,#87ae73,100,27,57,67.02,-24.28,26.13,hue090,green,Green
+brick,160,54,35,#a03623,9,64,38,38.26,42.89,35.11,hue000,red,Red
+burnt sienna,176,78,15,#b04e0f,23,84,37,45.24,36.93,51.11,hue030,orange,Orange
+reddish brown,127,43,10,#7f2b0a,17,85,27,30.07,34.87,37.73,hue030,red,Red
+cream,255,255,194,#ffffc2,60,100,88,98.7,-9.42,29.25,achromatic,yellow,Yellow
+coral,252,90,80,#fc5a50,3,97,65,60.42,61.03,39.4,hue000,red,Red
+ocean blue,3,113,156,#03719c,197,96,31,44.56,-10.61,-30.69,hue210,blue,Blue
+greenish,64,163,104,#40a368,144,44,45,60.14,-42.63,22.29,hue150,green,Green
+dark magenta,150,0,86,#960056,326,100,29,32.16,58.07,-5.46,hue330,purple,Purple
+red orange,253,60,6,#fd3c06,13,98,51,56.22,70.03,66.85,hue000,orange,Orange
+bluish purple,112,59,231,#703be7,258,78,57,41.75,61.12,-78.44,hue270,purple,Purple
+midnight blue,2,0,53,#020035,242,100,10,2.44,16.83,-31.09,hue240,black,Black
+light violet,214,180,252,#d6b4fc,268,92,85,78.44,25.66,-31.08,hue270,purple,Purple
+dusty rose,192,115,122,#c0737a,355,38,60,56.95,31.13,9.22,hue000,pink,Red
+medium blue,44,111,187,#2c6fbb,212,62,45,46.3,5.75,-46.03,hue210,blue,Blue
+greenish yellow,205,253,2,#cdfd02,71,98,50,93.12,-40.67,89.79,hue060,yellow,Yellow
+yellowish green,176,221,22,#b0dd16,74,82,48,82.38,-37.53,78.73,hue060,yellow,Yellow
+purplish blue,96,30,249,#601ef9,258,95,55,38.29,74.74,-94.37,hue270,purple,Purple
+greyish blue,94,129,157,#5e819d,207,25,49,52.41,-4.86,-18.89,hue210,blue,Blue
+grape,108,52,97,#6c3461,312,35,31,30.66,31.49,-15.6,hue300,purple,Purple
+light olive,172,191,105,#acbf69,73,40,58,74.22,-19.92,41.06,hue060,green,Green
+cornflower blue,81,112,215,#5170d7,226,63,58,49.79,20.84,-56.4,hue240,blue,Blue
+pinkish red,241,12,69,#f10c45,345,91,50,51.15,77.23,34.16,hue000,red,Red
+bright red,255,0,13,#ff000d,357,100,50,53.27,80.18,64.02,hue000,red,Red
+azure,6,154,243,#069af3,203,95,49,61.32,-1.38,-53.7,hue210,blue,Blue
+blue purple,87,41,206,#5729ce,257,67,48,34.12,59.23,-76.73,hue270,purple,Purple
+dark turquoise,4,92,90,#045c5a,179,92,19,34.84,-23.17,-5.48,hue180,blue,Blue
+electric blue,6,82,255,#0652ff,222,100,51,43.2,47.76,-89.74,hue210,blue,Blue
+off white,255,255,228,#ffffe4,60,100,95,99.37,-4.48,12.92,achromatic,white,White
+powder blue,177,209,252,#b1d1fc,214,93,84,82.9,-0.98,-24.51,hue210,blue,Blue
+wine,128,1,63,#80013f,331,98,25,26.65,50.7,1.24,hue330,purple,Purple
+dull green,116,166,98,#74a662,104,28,52,63.23,-29.75,30.0,hue090,green,Green
+apple green,118,205,38,#76cd26,91,69,48,74.61,-51.43,67.61,hue090,green,Green
+light turquoise,126,244,204,#7ef4cc,160,84,73,88.68,-42.67,9.06,hue150,green,Green

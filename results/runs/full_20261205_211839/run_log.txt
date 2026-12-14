@@ -1,0 +1,10 @@
+Output folder: mary_out\full_20261205_211839
+Traceback (most recent call last):
+  File "mary_full.py", line 389, in <module>
+    selftest() if "--selftest" in sys.argv else main()
+                                                ~~~~^^
+  File "mary_full.py", line 237, in main
+    colors = load_colors()
+  File "mary_full.py", line 99, in load_colors
+    from matplotlib.colors import XKCD_COLORS, to_rgb
+ModuleNotFoundError: No module named 'matplotlib'

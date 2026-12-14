@@ -1,0 +1,410 @@
+Output folder: mary_out\plus_blip_20261214_022710
+Loading weights:   0%|          | 0/1247 [00:00<?, ?it/s]Loading weights:   2%|2         | 30/1247 [00:00<00:06, 195.57it/s]Loading weights:   4%|4         | 50/1247 [00:00<00:14, 83.02it/s] Loading weights:   5%|5         | 66/1247 [00:00<00:16, 71.37it/s]Loading weights:   7%|6         | 82/1247 [00:00<00:14, 77.97it/s]Loading weights:   7%|7         | 91/1247 [00:01<00:16, 68.63it/s]Loading weights:   8%|7         | 99/1247 [00:01<00:18, 60.47it/s]Loading weights:   9%|8         | 111/1247 [00:01<00:18, 61.97it/s]Loading weights:  10%|9         | 119/1247 [00:01<00:17, 63.07it/s]Loading weights:  10%|#         | 130/1247 [00:01<00:20, 54.21it/s]Loading weights:  12%|#1        | 146/1247 [00:02<00:16, 65.64it/s]Loading weights:  12%|#2        | 153/1247 [00:02<00:17, 63.04it/s]Loading weights:  13%|#2        | 160/1247 [00:02<00:18, 58.65it/s]Loading weights:  13%|#3        | 166/1247 [00:02<00:18, 56.98it/s]Loading weights:  14%|#4        | 175/1247 [00:02<00:22, 47.24it/s]Loading weights:  15%|#5        | 193/1247 [00:02<00:16, 63.59it/s]Loading weights:  16%|#6        | 200/1247 [00:03<00:17, 58.35it/s]Loading weights:  17%|#6        | 207/1247 [00:03<00:18, 56.94it/s]Loading weights:  17%|#7        | 213/1247 [00:03<00:17, 57.53it/s]Loading weights:  18%|#8        | 225/1247 [00:03<00:17, 58.53it/s]Loading weights:  19%|#8        | 231/1247 [00:03<00:18, 56.43it/s]Loading weights:  19%|#9        | 240/1247 [00:03<00:17, 56.19it/s]Loading weights:  20%|#9        | 246/1247 [00:03<00:18, 53.91it/s]Loading weights:  21%|##        | 256/1247 [00:04<00:20, 47.20it/s]Loading weights:  22%|##1       | 271/1247 [00:04<00:16, 58.94it/s]Loading weights:  22%|##2       | 278/1247 [00:04<00:16, 59.33it/s]Loading weights:  23%|##3       | 288/1247 [00:04<00:15, 59.99it/s]Loading weights:  24%|##3       | 295/1247 [00:04<00:16, 56.11it/s]Loading weights:  25%|##4       | 306/1247 [00:05<00:17, 52.90it/s]Loading weights:  25%|##5       | 314/1247 [00:05<00:16, 57.18it/s]Loading weights:  26%|##5       | 320/1247 [00:05<00:18, 49.04it/s]Loading weights:  27%|##6       | 332/1247 [00:05<00:14, 63.15it/s]Loading weights:  27%|##7       | 340/1247 [00:05<00:16, 54.58it/s]Loading weights:  28%|##8       | 351/1247 [00:05<00:15, 58.33it/s]Loading weights:  29%|##8       | 358/1247 [00:05<00:14, 59.54it/s]Loading weights:  30%|##9       | 368/1247 [00:06<00:17, 50.33it/s]Loading weights:  31%|###       | 384/1247 [00:06<00:13, 62.10it/s]Loading weights:  31%|###1      | 391/1247 [00:06<00:14, 60.77it/s]Loading weights:  32%|###1      | 399/1247 [00:06<00:14, 58.51it/s]Loading weights:  33%|###2      | 406/1247 [00:06<00:14, 59.93it/s]Loading weights:  33%|###3      | 416/1247 [00:06<00:13, 60.15it/s]Loading weights:  34%|###3      | 423/1247 [00:07<00:15, 53.73it/s]Loading weights:  35%|###4      | 433/1247 [00:07<00:13, 62.61it/s]Loading weights:  35%|###5      | 440/1247 [00:07<00:14, 57.42it/s]Loading weights:  36%|###5      | 447/1247 [00:07<00:13, 57.15it/s]Loading weights:  36%|###6      | 453/1247 [00:07<00:13, 57.04it/s]Loading weights:  37%|###7      | 462/1247 [00:07<00:14, 55.71it/s]Loading weights:  38%|###7      | 468/1247 [00:07<00:14, 53.28it/s]Loading weights:  38%|###8      | 477/1247 [00:07<00:13, 55.91it/s]Loading weights:  39%|###8      | 483/1247 [00:08<00:13, 55.51it/s]Loading weights:  40%|###9      | 496/1247 [00:08<00:12, 61.29it/s]Loading weights:  40%|####      | 503/1247 [00:08<00:12, 57.49it/s]Loading weights:  43%|####2     | 532/1247 [00:08<00:06, 109.82it/s]Loading weights:  46%|####6     | 577/1247 [00:08<00:03, 191.66it/s]Loading weights:  51%|#####     | 630/1247 [00:08<00:02, 266.98it/s]Loading weights:  53%|#####2    | 659/1247 [00:08<00:02, 201.37it/s]Loading weights:  55%|#####4    | 683/1247 [00:09<00:03, 158.44it/s]Loading weights:  57%|#####6    | 706/1247 [00:09<00:03, 171.82it/s]Loading weights:  58%|#####8    | 727/1247 [00:09<00:03, 162.53it/s]Loading weights:  60%|#####9    | 746/1247 [00:09<00:03, 143.33it/s]Loading weights:  61%|######1   | 763/1247 [00:09<00:03, 139.64it/s]Loading weights:  62%|######2   | 779/1247 [00:09<00:03, 128.35it/s]Loading weights:  79%|#######8  | 981/1247 [00:10<00:00, 495.81it/s]Loading weights:  83%|########2 | 1035/1247 [00:10<00:00, 339.80it/s]Loading weights:  86%|########6 | 1078/1247 [00:10<00:00, 272.89it/s]Loading weights:  89%|########9 | 1113/1247 [00:10<00:00, 226.27it/s]Loading weights:  92%|#########1| 1142/1247 [00:11<00:00, 216.51it/s]Loading weights:  94%|#########3| 1168/1247 [00:11<00:00, 197.23it/s]Loading weights:  95%|#########5| 1190/1247 [00:11<00:00, 190.20it/s]Loading weights:  97%|#########7| 1211/1247 [00:11<00:00, 173.14it/s]Loading weights:  99%|#########8| 1230/1247 [00:11<00:00, 173.08it/s]Loading weights: 100%|##########| 1247/1247 [00:11<00:00, 105.98it/s]
+text model: read the four books for every colour
+image tokens: 32 at positions 0..31 of 42; 32 layers; hidden size 2560
+model pair: BLIP-2 with frozen OPT-2.7B (text model: the same OPT-2.7B, no image)
+   book 'name', first colour: ['The color purple', 'It was painted purple', 'Her favorite color is purple', 'The wall is purple']
+   book 'rgb', first colour: ['The color with RGB values (126, 30, 156)', 'rgb(126, 30, 156) is a shade of', 'A wall painted in the color rgb(126, 30, 156) looks', 'Red 126, green 30, blue 156. The name of this color is']
+   book 'hex', first colour: ['The color #7e1e9c', 'The hex color code #7e1e9c is a shade of', 'A wall painted in the color #7e1e9c looks', 'Color code #7e1e9c. The name of this color is']
+   book 'hsl', first colour: ['The color with hue 286 degrees, saturation 68 percent and lightness 36 percent', 'hsl(286, 68%, 36%) is a shade of', 'A wall painted in the color hsl(286, 68%, 36%) looks', 'Hue 286 degrees, saturation 68 percent, lightness 36 percent. The name of this color is']
+text states ready  66s
+recorded real seeing for 150 colours  72s;  gray patch untouched: model says 'Grey'
+
+== Do the spaces agree on which colours are close? Spearman over all 11175 colour pairs (1 = same ordering)
+   colour space (CIELAB)    vs seeing states, layer 0           0.460
+   colour space (CIELAB)    vs seeing states, layer 4           0.464
+   colour space (CIELAB)    vs seeing states, layer 12          0.467
+   book name  best text layer: vs colour space 0.316 (layer 24);  vs seeing states 0.320 (layer 24)
+   book rgb   best text layer: vs colour space 0.308 (layer 16);  vs seeing states 0.248 (layer 8)
+   book hex   best text layer: vs colour space 0.103 (layer 24);  vs seeing states 0.108 (layer 24)
+   book hsl   best text layer: vs colour space 0.190 (layer 8);  vs seeing states 0.226 (layer 16)
+   book all   best text layer: vs colour space 0.321 (layer 16);  vs seeing states 0.312 (layer 16)
+
+layer 0: ceiling check, real_full same_word = 1.000  81s
+  layer 0: room 'shade' done and saved  243s
+
+== single shades withheld  [room=shade, layer=0]
+cond              n   same_word   shade_dE  exact_shade   state_cos
+real_full       150       1.000       0.00        0.993           -
+phys_rbf        150       0.927       3.75        0.693       0.904
+phys_lin        150       0.740      18.64        0.220       0.568
+txt_name        150       0.793      33.46        0.167       0.473
+two_name        150       0.673      38.92        0.047       0.433
+txt_rgb         150       0.627      31.44        0.127       0.478
+two_rgb         150       0.580      26.10        0.187       0.565
+txt_hex         150       0.413      53.25        0.020       0.282
+two_hex         150       0.413      47.17        0.020       0.301
+txt_hsl         150       0.687      25.73        0.227       0.500
+two_hsl         150       0.553      36.34        0.073       0.412
+txt_all         150       0.833      15.47        0.353       0.668
+two_all         150       0.713      24.94        0.193       0.620
+nn_tokens       150       0.813      10.78        0.000       0.834
+mean_tokens     150       0.287      81.42        0.000           -
+raw_text        150       0.447      61.99        0.020       0.027
+shuffled_rbf    150       0.227      76.95        0.000       0.029
+shuffled_phys   150       0.273      74.32        0.000       0.002
+txtsh_name      150       0.120      84.49        0.000      -0.005
+twosh_name      150       0.113      76.17        0.000      -0.012
+txtsh_rgb       150       0.187      83.32        0.013       0.046
+twosh_rgb       150       0.167      80.99        0.007       0.003
+txtsh_hex       150       0.193      83.92        0.007      -0.050
+twosh_hex       150       0.113      82.66        0.000      -0.055
+txtsh_hsl       150       0.207      80.67        0.007       0.026
+twosh_hsl       150       0.213      78.51        0.000       0.036
+txtsh_all       150       0.160      89.64        0.007      -0.038
+twosh_all       150       0.127      77.99        0.007      -0.022
+none            150       0.013      71.36        0.007           -
+  layer 0: room 'arc030' done and saved  395s
+
+== 30 degrees of hue withheld  [room=arc030, layer=0]
+cond              n   same_word   shade_dE  exact_shade   state_cos
+real_full       140       1.000       0.00        0.993           -
+phys_rbf        140       0.814      13.13        0.321       0.746
+phys_lin        140       0.536      29.99        0.057       0.462
+txt_name        140       0.679      45.68        0.064       0.347
+two_name        140       0.536      50.13        0.000       0.287
+txt_rgb         140       0.471      41.45        0.086       0.435
+two_rgb         140       0.614      29.20        0.071       0.510
+txt_hex         140       0.279      62.56        0.029       0.236
+two_hex         140       0.343      53.97        0.021       0.274
+txt_hsl         140       0.400      49.60        0.043       0.346
+two_hsl         140       0.329      50.02        0.029       0.260
+txt_all         140       0.643      27.66        0.150       0.559
+two_all         140       0.593      32.82        0.107       0.469
+nn_tokens       140       0.636      18.80        0.000       0.663
+mean_tokens     140       0.100      91.74        0.000           -
+raw_text        140       0.279      88.53        0.000       0.029
+shuffled_rbf    140       0.086      94.13        0.000       0.019
+shuffled_phys   140       0.043      87.91        0.000       0.056
+txtsh_name      140       0.114      91.07        0.000      -0.009
+twosh_name      140       0.136      88.05        0.007       0.045
+txtsh_rgb       140       0.079      92.06        0.000      -0.028
+twosh_rgb       140       0.129      87.04        0.000       0.033
+txtsh_hex       140       0.136      88.19        0.000      -0.010
+twosh_hex       140       0.086      83.77        0.000       0.044
+txtsh_hsl       140       0.121      88.70        0.000      -0.011
+twosh_hsl       140       0.107      90.73        0.000       0.026
+txtsh_all       140       0.171      93.30        0.000       0.013
+twosh_all       140       0.150      83.79        0.000       0.042
+none            140       0.000      72.37        0.000           -
+  layer 0: room 'arc090' done and saved  545s
+
+== 90 degrees withheld  [room=arc090, layer=0]
+cond              n   same_word   shade_dE  exact_shade   state_cos
+real_full       140       1.000       0.00        0.993           -
+phys_rbf        140       0.336      55.43        0.029       0.472
+phys_lin        140       0.336      53.93        0.000       0.272
+txt_name        140       0.407      71.35        0.000       0.217
+two_name        140       0.250      65.34        0.000       0.112
+txt_rgb         140       0.186      67.56        0.000       0.226
+two_rgb         140       0.171      65.10        0.000       0.253
+txt_hex         140       0.071      86.73        0.000       0.118
+two_hex         140       0.071      70.91        0.000       0.131
+txt_hsl         140       0.057      76.65        0.000       0.218
+two_hsl         140       0.064      71.22        0.000       0.076
+txt_all         140       0.307      60.28        0.000       0.354
+two_all         140       0.179      56.56        0.000       0.164
+nn_tokens       140       0.407      34.91        0.000       0.402
+mean_tokens     140       0.000     113.59        0.000           -
+raw_text        140       0.021     106.73        0.000       0.032
+shuffled_rbf    140       0.000     113.07        0.000      -0.055
+shuffled_phys   140       0.021     110.68        0.000       0.005
+txtsh_name      140       0.029     104.41        0.000       0.003
+twosh_name      140       0.050      97.54        0.000       0.010
+txtsh_rgb       140       0.057      98.87        0.000       0.009
+twosh_rgb       140       0.043      94.29        0.000       0.008
+txtsh_hex       140       0.071      96.14        0.000       0.006
+twosh_hex       140       0.036      90.11        0.000      -0.004
+txtsh_hsl       140       0.107      93.06        0.000      -0.037
+twosh_hsl       140       0.079      92.18        0.000       0.003
+txtsh_all       140       0.050     101.07        0.000      -0.038
+twosh_all       140       0.057      93.04        0.000      -0.010
+none            140       0.000      72.37        0.000           -
+  layer 0: room 'arc150' done and saved  696s
+
+== 150 degrees withheld  [room=arc150, layer=0]
+cond              n   same_word   shade_dE  exact_shade   state_cos
+real_full       140       1.000       0.00        0.993           -
+phys_rbf        140       0.121      89.83        0.014       0.235
+phys_lin        140       0.243      80.49        0.000       0.144
+txt_name        140       0.307      85.37        0.000       0.151
+two_name        140       0.107      77.53        0.000       0.075
+txt_rgb         140       0.086      83.83        0.000       0.161
+two_rgb         140       0.050      77.43        0.000       0.106
+txt_hex         140       0.029      96.95        0.000       0.090
+two_hex         140       0.014      84.29        0.000       0.049
+txt_hsl         140       0.050      88.52        0.007       0.207
+two_hsl         140       0.021      78.69        0.000       0.062
+txt_all         140       0.100      84.16        0.000       0.249
+two_all         140       0.036      70.60        0.007       0.032
+nn_tokens       140       0.293      47.19        0.000       0.181
+mean_tokens     140       0.000     110.33        0.000           -
+raw_text        140       0.000     111.38        0.000       0.034
+shuffled_rbf    140       0.000     110.34        0.000       0.069
+shuffled_phys   140       0.000     118.68        0.000       0.032
+txtsh_name      140       0.014     104.89        0.000       0.063
+twosh_name      140       0.036     105.59        0.000       0.045
+txtsh_rgb       140       0.007     111.92        0.000       0.039
+twosh_rgb       140       0.000     109.07        0.000       0.011
+txtsh_hex       140       0.014     105.29        0.000      -0.005
+twosh_hex       140       0.007     101.12        0.000      -0.036
+txtsh_hsl       140       0.029     102.47        0.000       0.009
+twosh_hsl       140       0.036      97.73        0.000       0.008
+txtsh_all       140       0.021     103.92        0.000      -0.021
+twosh_all       140       0.021      95.29        0.000      -0.025
+none            140       0.000      72.37        0.000           -
+  layer 0: room 'arc210' done and saved  845s
+
+== 210 degrees withheld  [room=arc210, layer=0]
+cond              n   same_word   shade_dE  exact_shade   state_cos
+real_full       140       1.000       0.00        0.993           -
+phys_rbf        140       0.043      98.17        0.007       0.182
+phys_lin        140       0.257      70.21        0.007       0.132
+txt_name        140       0.229      90.78        0.000       0.159
+two_name        140       0.036      83.05        0.000       0.039
+txt_rgb         140       0.064      89.13        0.000       0.078
+two_rgb         140       0.029      84.23        0.000       0.124
+txt_hex         140       0.000     103.91        0.000       0.075
+two_hex         140       0.000      97.78        0.000       0.023
+txt_hsl         140       0.029      95.58        0.007       0.201
+two_hsl         140       0.007      91.44        0.000       0.053
+txt_all         140       0.043      96.51        0.000       0.210
+two_all         140       0.000      85.57        0.000       0.080
+nn_tokens       140       0.179      51.90        0.000       0.131
+mean_tokens     140       0.000     111.84        0.000           -
+raw_text        140       0.000     112.74        0.000       0.035
+shuffled_rbf    140       0.000     111.89        0.000       0.034
+shuffled_phys   140       0.000     111.44        0.000      -0.018
+txtsh_name      140       0.000     111.99        0.000       0.000
+twosh_name      140       0.021     107.84        0.000      -0.004
+txtsh_rgb       140       0.014     111.94        0.000      -0.021
+twosh_rgb       140       0.000     108.72        0.000      -0.013
+txtsh_hex       140       0.000     108.68        0.000      -0.005
+twosh_hex       140       0.000     108.27        0.000      -0.025
+txtsh_hsl       140       0.000     108.09        0.000      -0.022
+twosh_hsl       140       0.007     107.17        0.000      -0.031
+txtsh_all       140       0.000     111.57        0.000       0.005
+twosh_all       140       0.000     107.90        0.000      -0.048
+none            140       0.000      72.37        0.000           -
+  layer 0: room 'grays' done and saved  991s
+
+== every hue withheld (only grays kept)  [room=grays, layer=0]
+cond              n   same_word   shade_dE  exact_shade   state_cos
+real_full       140       1.000       0.00        0.993           -
+phys_rbf        140       0.321      75.97        0.000       0.195
+phys_lin        140       0.193      67.55        0.000      -0.030
+txt_name        140       0.243      70.41        0.000       0.282
+two_name        140       0.100      67.90        0.000       0.026
+txt_rgb         140       0.057      65.95        0.000       0.192
+two_rgb         140       0.000      63.53        0.000      -0.032
+txt_hex         140       0.057      66.49        0.000       0.141
+two_hex         140       0.007      68.07        0.000       0.014
+txt_hsl         140       0.050      65.09        0.000       0.115
+two_hsl         140       0.014      65.53        0.000      -0.048
+txt_all         140       0.036      60.95        0.000       0.160
+two_all         140       0.000      63.07        0.000      -0.033
+nn_tokens       140       0.193      52.48        0.000       0.171
+mean_tokens     140       0.307      76.74        0.000           -
+raw_text        140       0.557      76.74        0.000       0.017
+shuffled_rbf    140       0.307      76.74        0.000       0.053
+shuffled_phys   140       0.164      76.74        0.000       0.004
+txtsh_name      140       0.150      75.52        0.000       0.005
+twosh_name      140       0.143      77.18        0.000      -0.236
+txtsh_rgb       140       0.036      71.97        0.000      -0.045
+twosh_rgb       140       0.021      68.59        0.000      -0.035
+txtsh_hex       140       0.093      76.12        0.000       0.163
+twosh_hex       140       0.000      69.54        0.000      -0.025
+txtsh_hsl       140       0.143      77.68        0.014       0.134
+twosh_hsl       140       0.021      70.31        0.000      -0.061
+txtsh_all       140       0.121      74.91        0.000      -0.079
+twosh_all       140       0.000      68.45        0.000      -0.033
+none            140       0.000      72.37        0.000           -
+
+layer 4: ceiling check, real_full same_word = 1.000  996s
+  layer 4: room 'shade' done and saved  1166s
+  layer 4: room 'arc030' done and saved  1329s
+  layer 4: room 'arc090' done and saved  1490s
+  layer 4: room 'arc150' done and saved  1649s
+  layer 4: room 'arc210' done and saved  1807s
+  layer 4: room 'grays' done and saved  1961s
+
+layer 12: ceiling check, real_full same_word = 0.987  1967s
+  layer 12: room 'shade' done and saved  2139s
+  layer 12: room 'arc030' done and saved  2302s
+  layer 12: room 'arc090' done and saved  2463s
+  layer 12: room 'arc150' done and saved  2622s
+  layer 12: room 'arc210' done and saved  2780s
+  layer 12: room 'grays' done and saved  2935s
+
+== VERDICTS. A map passes a room only if it beats mean_tokens, nn_tokens, raw_text and its own shuffled control
+   on word AND shade (95% interval above 0). Primary: room arc030, layer 0.
+
+   layer 0         shade   arc030   arc090   arc150   arc210    grays
+   phys_rbf         PASS     PASS     fail     fail     fail     fail
+   phys_lin         fail     fail     fail     fail     fail     fail
+   txt_name         fail     fail     fail     fail     fail     fail
+   two_name         fail     fail     fail     fail     fail     fail
+   txt_rgb          fail     fail     fail     fail     fail     fail
+   two_rgb          fail     fail     fail     fail     fail     fail
+   txt_hex          fail     fail     fail     fail     fail     fail
+   two_hex          fail     fail     fail     fail     fail     fail
+   txt_hsl          fail     fail     fail     fail     fail     fail
+   two_hsl          fail     fail     fail     fail     fail     fail
+   txt_all          fail     fail     fail     fail     fail     fail
+   two_all          fail     fail     fail     fail     fail     fail
+
+   layer 4         shade   arc030   arc090   arc150   arc210    grays
+   phys_rbf         PASS     PASS     fail     fail     fail     fail
+   phys_lin         fail     fail     fail     fail     fail     fail
+   txt_name         fail     fail     fail     fail     fail     fail
+   two_name         fail     fail     fail     fail     fail     fail
+   txt_rgb          fail     fail     fail     fail     fail     fail
+   two_rgb          fail     fail     fail     fail     fail     fail
+   txt_hex          fail     fail     fail     fail     fail     fail
+   two_hex          fail     fail     fail     fail     fail     fail
+   txt_hsl          fail     fail     fail     fail     fail     fail
+   two_hsl          fail     fail     fail     fail     fail     fail
+   txt_all          fail     fail     fail     fail     fail     fail
+   two_all          fail     fail     fail     fail     fail     fail
+
+   layer 12        shade   arc030   arc090   arc150   arc210    grays
+   phys_rbf         PASS     fail     fail     fail     fail     fail
+   phys_lin         fail     fail     fail     fail     fail     fail
+   txt_name         fail     fail     fail     fail     fail     fail
+   two_name         fail     fail     fail     fail     fail     fail
+   txt_rgb          fail     fail     fail     fail     fail     fail
+   two_rgb          fail     fail     fail     fail     fail     fail
+   txt_hex          fail     fail     fail     fail     fail     fail
+   two_hex          fail     fail     fail     fail     fail     fail
+   txt_hsl          fail     fail     fail     fail     fail     fail
+   two_hsl          fail     fail     fail     fail     fail     fail
+   txt_all          fail     fail     fail     fail     fail     fail
+   two_all          fail     fail     fail     fail     fail     fail
+
+== BLIND-SPOT CURVE, layer 0, the 140 chromatic colours in every room
+
+   shade error (Delta E; lower is better)
+   cond             shade   arc030   arc090   arc150   arc210    grays
+   real_full         0.00     0.00     0.00     0.00     0.00     0.00
+   phys_rbf          3.15    13.13    55.43    89.83    98.17    75.97
+   phys_lin         18.23    29.99    53.93    80.49    70.21    67.55
+   two_name         39.02    50.13    65.34    77.53    83.05    67.90
+   txt_name         32.99    45.68    71.35    85.37    90.78    70.41
+   two_rgb          25.70    29.20    65.10    77.43    84.23    63.53
+   txt_rgb          30.94    41.45    67.56    83.83    89.13    65.95
+   two_hex          47.56    53.97    70.91    84.29    97.78    68.07
+   txt_hex          54.35    62.56    86.73    96.95   103.91    66.49
+   two_hsl          35.28    50.02    71.22    78.69    91.44    65.53
+   txt_hsl          24.34    49.60    76.65    88.52    95.58    65.09
+   two_all          25.02    32.82    56.56    70.60    85.57    63.07
+   txt_all          14.81    27.66    60.28    84.16    96.51    60.95
+   nn_tokens        10.60    18.80    34.91    47.19    51.90    52.48
+   mean_tokens      82.85    91.74   113.59   110.33   111.84    76.74
+   raw_text         63.11    88.53   106.73   111.38   112.74    76.74
+   none             72.37    72.37    72.37    72.37    72.37    72.37
+
+   same colour word as real seeing
+   cond             shade   arc030   arc090   arc150   arc210    grays
+   real_full         1.00     1.00     1.00     1.00     1.00     1.00
+   phys_rbf          0.94     0.81     0.34     0.12     0.04     0.32
+   phys_lin          0.78     0.54     0.34     0.24     0.26     0.19
+   two_name          0.69     0.54     0.25     0.11     0.04     0.10
+   txt_name          0.81     0.68     0.41     0.31     0.23     0.24
+   two_rgb           0.60     0.61     0.17     0.05     0.03     0.00
+   txt_rgb           0.64     0.47     0.19     0.09     0.06     0.06
+   two_hex           0.43     0.34     0.07     0.01     0.00     0.01
+   txt_hex           0.42     0.28     0.07     0.03     0.00     0.06
+   two_hsl           0.57     0.33     0.06     0.02     0.01     0.01
+   txt_hsl           0.70     0.40     0.06     0.05     0.03     0.05
+   two_all           0.72     0.59     0.18     0.04     0.00     0.00
+   txt_all           0.84     0.64     0.31     0.10     0.04     0.04
+   nn_tokens         0.84     0.64     0.41     0.29     0.18     0.19
+   mean_tokens       0.31     0.10     0.00     0.00     0.00     0.31
+   raw_text          0.47     0.28     0.02     0.00     0.00     0.56
+   none              0.00     0.00     0.00     0.00     0.00     0.00
+
+== Can the text model locate the colour from each book? Error in Delta E, layer 0 (mean_dE = guessing the average kept colour)
+   room     book    located   shuffled   mean_dE
+   arc030   all        28.6       81.2      68.6
+   arc030   hex        51.7       83.3      68.6
+   arc030   hsl        46.8       93.7      68.6
+   arc030   name       47.5       90.7      68.6
+   arc030   rgb        25.2       92.0      68.6
+   arc090   all        44.4       90.2      78.6
+   arc090   hex        61.9       89.3      78.6
+   arc090   hsl        65.0       94.2      78.6
+   arc090   name       59.4      100.0      78.6
+   arc090   rgb        34.5       94.6      78.6
+   arc150   all        66.6       91.6      89.4
+   arc150   hex        79.1       98.3      89.4
+   arc150   hsl        76.6       96.3      89.4
+   arc150   name       71.3      110.4      89.4
+   arc150   rgb        53.4      109.8      89.4
+   arc210   all        82.3      103.8      97.8
+   arc210   hex        93.6      107.2      97.8
+   arc210   hsl        87.9      106.9      97.8
+   arc210   name       78.3      114.0      97.8
+   arc210   rgb        77.5      108.4      97.8
+   grays    all        60.0       68.0      66.7
+   grays    hex        65.7       68.1      66.7
+   grays    hsl        63.1       71.2      66.7
+   grays    name       64.2       83.3      66.7
+   grays    rgb        60.6       67.3      66.7
+   shade    all        23.6       77.0      62.4
+   shade    hex        47.7       84.6      62.4
+   shade    hsl        36.4       86.8      62.4
+   shade    name       37.9       77.8      62.4
+   shade    rgb        24.8       83.9      62.4
+
+== Map settings chosen on the kept colours, room arc030, layer 0 (count of folds)
+   locate_all   L16_linear       lambda=1e-06  x12
+   locate_hex   L16_linear       lambda=1e-06  x10
+   locate_hex   L24_linear       lambda=1e-06  x2
+   locate_hsl   L4_linear        lambda=1e-06  x12
+   locate_name  L16_linear       lambda=1e-06  x12
+   locate_rgb   L16_linear       lambda=1e-06  x6
+   locate_rgb   L24_linear       lambda=1e-06  x5
+   locate_rgb   L4_linear        lambda=1e-06  x1
+   phys_lin     lab+rgb          lambda=0.01  x12
+   phys_rbf     sigma_20         lambda=0.01  x1
+   phys_rbf     sigma_20         lambda=0.1  x11
+   txt_all      L16_linear       lambda=1e-06  x12
+   txt_hex      L16_linear       lambda=1e-06  x12
+   txt_hsl      L4_linear        lambda=1e-06  x12
+   txt_name     L16_linear       lambda=1e-06  x12
+   txt_rgb      L24_linear       lambda=1e-06  x11
+   txt_rgb      L4_linear        lambda=1e-06  x1
+
+== What the model says for the red sector (room arc030, layer 0, first 6 tokens)
+   red            real_image: red Question: What color | real_full: red Question: What color | phys_rbf: This is a dark, rich | two_name: It's a deep red | txt_name: It's a bright, vibrant | two_rgb: It's red Question: | txt_rgb: This is a dark brown | nn_tokens: Orange Question: What color | raw_text: It's a dark green | none: Grey Question: What
+   salmon         real_image: It's a bright, bright | real_full: It's a bright, vibrant | phys_rbf: It's a bright, bright | two_name: brown This is a | txt_name: This is a dark green color | two_rgb: It's a deep, rich | txt_rgb: It's a bright, bright | nn_tokens: Orange Question: What color | raw_text: It's a light blue | none: Grey Question: What
+   rose           real_image: It's a pink color | real_full: It's a pink color | phys_rbf: It's a deep, rich | two_name: It's purple Question: | txt_name: It's a deep red | two_rgb: It's pink Question: | txt_rgb: This is a deep, rich | nn_tokens: It's a deep red | raw_text: It's a dark green | none: Grey Question: What
+   dark red       real_image: red Question: What color | real_full: red Question: What color | phys_rbf: red Question: What color | two_name: It's a deep red | txt_name: This is a dark red | two_rgb: brown Question: What | txt_rgb: Dark green Question: What | nn_tokens: brown This is a | raw_text: It's a dark green | none: Grey Question: What
+   brick red      real_image: red Question: What color | real_full: red Question: What color | phys_rbf: red Question: What color | two_name: It's a deep, rich | txt_name: This is a light blue color | two_rgb: It's a dark red | txt_rgb: It's a dark red | nn_tokens: red Question: What color | raw_text: It's a dark green | none: Grey Question: What
+   light red      real_image: red Question: What color | real_full: red Question: What color | phys_rbf: It's a bright, rich | two_name: pink Question: What color | txt_name: It's a bright, bright | two_rgb: It's a deep red | txt_rgb: It's a pink color | nn_tokens: Orange Question: What color | raw_text: It's a light blue | none: Grey Question: What
+   crimson        real_image: red Question: What color | real_full: red Question: What color | phys_rbf: red Question: What color | two_name: It's a deep red | txt_name: This is a very dark red | two_rgb: maroon The color | txt_rgb: Dark red Question: What | nn_tokens: brown This is a | raw_text: It's a dark green | none: Grey Question: What
+   brick          real_image: red The color red | real_full: red The color red | phys_rbf: red Question: What color | two_name: purple Question: What color | txt_name: Dark Blue Question: What | two_rgb: brown brown color | txt_rgb: It's a dark brown | nn_tokens: brown This is a | raw_text: It's a dark green | none: Grey Question: What
+   coral          real_image: It's red Question: | real_full: red Question: What color | phys_rbf: This is a dark red | two_name: It's a deep red | txt_name: This is a dark red color | two_rgb: It's a deep red | txt_rgb: It's a dark orange | nn_tokens: Orange Question: What color | raw_text: This is a light blue color | none: Grey Question: What
+   red orange     real_image: Orange Question: What color | real_full: Orange Question: What color | phys_rbf: Orange Question: What color | two_name: Orange Question: What color | txt_name: Orange Question: What color | two_rgb: Orange Question: What color | txt_rgb: Orange Question: What color | nn_tokens: Orange Question: What color | raw_text: This is a light blue color | none: Grey Question: What
+   dusty rose     real_image: It's a pink color | real_full: It's a pink color | phys_rbf: It's a deep, rich | two_name: This is a color that is | txt_name: It's a deep, dark | two_rgb: It's a light pink | txt_rgb: It's a deep, rich | nn_tokens: It's a deep, rich | raw_text: It's a dark green | none: Grey Question: What
+   pinkish red    real_image: red Question: What color | real_full: red Question: What color | phys_rbf: It's a bright, rich | two_name: It's a bright pink | txt_name: It's a bright red | two_rgb: It's a deep, rich | txt_rgb: It's purple Question: | nn_tokens: It's a deep red | raw_text: It's a dark green | none: Grey Question: What
+   bright red     real_image: red Question: What color | real_full: red Question: What color | phys_rbf: This is a light blue color | two_name: It's pink Question: | txt_name: red Question: What color | two_rgb: Orange Question: What color | txt_rgb: It's a bright red | nn_tokens: Orange Question: What color | raw_text: It's a light blue | none: Grey Question: What
+
+Total time 2970s. Everything is in: mary_out\plus_blip_20261214_022710
+   mary_plus_blip_colors.csv
+   mary_plus_blip_curve.csv
+   mary_plus_blip_demo_red.csv
+   mary_plus_blip_geometry.csv
+   mary_plus_blip_locate_rows.csv
+   mary_plus_blip_locate_summary.csv
+   mary_plus_blip_map_settings.csv
+   mary_plus_blip_prediction_summary.csv
+   mary_plus_blip_states.npz
+   mary_plus_blip_summary.json
+   mary_plus_blip_transplant_by_sector.csv
+   mary_plus_blip_transplant_rows.csv
+   mary_plus_blip_transplant_summary.csv
+   mary_plus_blip_verdicts.csv
+   mary_plus_curve.pdf
+   mary_plus_curve.png
+   run_log.txt
